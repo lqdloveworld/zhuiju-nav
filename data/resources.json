@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T01:01:18.098Z",
+  "updatedAt": "2026-12-03T01:00:47.739Z",
   "categories": [
     {
       "id": "online",
@@ -79,15 +79,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 496,
+        "ms": 431,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.092Z"
+        "at": "2026-12-03T01:00:47.721Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -102,7 +102,7 @@
       "desc": "页面无广告，资源成系列",
       "scores": {
         "rich": 4,
-        "fast": 4,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -111,16 +111,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 588,
+        "ms": 137,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.5,
+      "lastOk": "2026-12-03",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -143,15 +143,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 125,
+        "ms": 199,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -176,15 +176,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 200,
+        "ms": 255,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -209,12 +209,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 550,
+        "ms": 1215,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "lastOk": "2026-10-25",
       "rating": 4,
@@ -243,12 +243,12 @@
       "mirrors": [],
       "check": {
         "code": 523,
-        "ms": 8411,
+        "ms": 10238,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "rating": 3.8,
@@ -267,7 +267,7 @@
       "desc": "高清电影在线观看",
       "scores": {
         "rich": 4,
-        "fast": 5,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -276,16 +276,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 148,
+        "ms": 1160,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.5,
+      "lastOk": "2026-12-03",
+      "rating": 4,
       "reach": "cn"
     },
     {
@@ -308,15 +308,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 455,
+        "ms": 682,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -343,12 +343,12 @@
       ],
       "check": {
         "code": 403,
-        "ms": 1870,
+        "ms": 593,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "lastOk": "2026-10-25",
       "rating": 3.3,
@@ -376,13 +376,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 10075,
+        "ms": 10119,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-13",
@@ -402,7 +402,7 @@
       "desc": "面向海外华人的影视站",
       "scores": {
         "rich": 5,
-        "fast": 1,
+        "fast": 5,
         "clean": 3,
         "stable": 5
       },
@@ -411,16 +411,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 5151,
+        "ms": 184,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.093Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.5,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "vpn"
     },
     {
@@ -435,7 +435,7 @@
       "desc": "国内海外影视剧资源",
       "scores": {
         "rich": 4,
-        "fast": 4,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -444,16 +444,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 660,
+        "ms": 964,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4,
       "reach": "vpn"
     },
     {
@@ -477,12 +477,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 790,
+        "ms": 6758,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "lastOk": "2026-11-18",
       "rating": 2.5,
@@ -513,15 +513,15 @@
       ],
       "check": {
         "code": 206,
-        "ms": 647,
+        "ms": 514,
         "ok": true,
         "limited": false,
         "mirror": "https://github.com/fish2018/pansou",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -546,12 +546,12 @@
       "mirrors": [],
       "check": {
         "code": 502,
-        "ms": 214,
+        "ms": 545,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "rating": 3.5,
@@ -581,12 +581,12 @@
       "mirrors": [],
       "check": {
         "code": 502,
-        "ms": 214,
+        "ms": 217,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "rating": 3.5,
@@ -610,22 +610,23 @@
         "clean": 4,
         "stable": 1
       },
-      "status": "live",
+      "status": "unreachable",
       "firstSeen": "2026-10-25",
       "mirrors": [],
       "check": {
-        "code": 301,
-        "ms": 2110,
-        "ok": true,
+        "code": 502,
+        "ms": 454,
+        "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "rating": 3,
       "lastOk": "2026-12-02",
-      "reach": "cn"
+      "reach": "cn",
+      "unreachableSince": "2026-12-03"
     },
     {
       "id": "pomo",
@@ -648,15 +649,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 840,
+        "ms": 889,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -672,7 +673,7 @@
       "desc": "高清电影美剧 BT 种子",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
@@ -681,16 +682,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1668,
+        "ms": 2102,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 3.8,
       "reach": "cn"
     },
     {
@@ -713,13 +714,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 1956,
+        "ms": 5205,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
       "rating": 3.3,
@@ -738,7 +739,7 @@
       "desc": "4K 高清电影 BT 下载",
       "scores": {
         "rich": 4,
-        "fast": 1,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
@@ -747,16 +748,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 6319,
+        "ms": 703,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.3,
+      "lastOk": "2026-12-03",
+      "rating": 4,
       "reach": "cn"
     },
     {
@@ -770,7 +771,7 @@
       "desc": "美剧资源全高清无广告",
       "scores": {
         "rich": 4,
-        "fast": 2,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -779,16 +780,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 2067,
+        "ms": 653,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -802,7 +803,7 @@
       "desc": "无删减、无广告磁力站",
       "scores": {
         "rich": 4,
-        "fast": 1,
+        "fast": 5,
         "clean": 4,
         "stable": 5
       },
@@ -811,16 +812,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 5403,
+        "ms": 393,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.5,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -835,7 +836,7 @@
       "desc": "无水印 4K 高清 BT 种子",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
@@ -844,16 +845,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1719,
+        "ms": 2001,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.722Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.8,
+      "lastOk": "2026-12-03",
+      "rating": 3.5,
       "reach": "cn"
     },
     {
@@ -876,12 +877,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 1043,
+        "ms": 1881,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "lastOk": "2026-10-25",
       "rating": 2.5,
@@ -901,7 +902,7 @@
       "desc": "聚合多站书源的小说搜索引擎",
       "scores": {
         "rich": 5,
-        "fast": 1,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -912,16 +913,16 @@
       ],
       "check": {
         "code": 206,
-        "ms": 5389,
+        "ms": 599,
         "ok": true,
         "limited": false,
         "mirror": "https://github.com/howie6879/owllook",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.8,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -945,15 +946,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 5397,
+        "ms": 5994,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4,
       "reach": "cn"
     },
@@ -969,7 +970,7 @@
       "desc": "千万册电子书自助上传库，域名轮换频繁",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
@@ -978,17 +979,17 @@
       "mirrors": [],
       "check": {
         "code": 307,
-        "ms": 1360,
+        "ms": 660,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "rating": 4,
+      "rating": 4.3,
       "reach": "vpn",
-      "lastOk": "2026-12-02"
+      "lastOk": "2026-12-03"
     },
     {
       "id": "annas",
@@ -1011,13 +1012,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 299,
+        "ms": 119,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
       "rating": 3.3,
@@ -1039,7 +1040,7 @@
       "desc": "开源阅读器（阅读3.0），导入书源后全网搜书，起点付费书也能看",
       "scores": {
         "rich": 5,
-        "fast": 5,
+        "fast": 2,
         "clean": 5,
         "stable": 5
       },
@@ -1048,16 +1049,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 397,
+        "ms": 3620,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 5,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1083,15 +1084,15 @@
       ],
       "check": {
         "code": 206,
-        "ms": 317,
+        "ms": 342,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1107,7 +1108,7 @@
       "desc": "一站式弹幕追番平台",
       "scores": {
         "rich": 4,
-        "fast": 4,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -1118,16 +1119,16 @@
       ],
       "check": {
         "code": 200,
-        "ms": 715,
+        "ms": 122,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.5,
+      "lastOk": "2026-12-03",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -1150,12 +1151,12 @@
       "mirrors": [],
       "check": {
         "code": 444,
-        "ms": 888,
+        "ms": 464,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.723Z"
       },
       "failStreak": 0,
       "rating": 3,
@@ -1176,7 +1177,7 @@
       "desc": "TVBox 二开空壳，自带视频源",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1185,16 +1186,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 4263,
+        "ms": 1809,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1208,7 +1209,7 @@
       "desc": "TVBox 4K 单仓配置地址",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1217,16 +1218,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 2281,
+        "ms": 1493,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1240,7 +1241,7 @@
       "desc": "多仓聚合配置，含多个子源",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 5,
         "clean": 4,
         "stable": 5
       },
@@ -1248,17 +1249,17 @@
       "firstSeen": "2026-10-25",
       "mirrors": [],
       "check": {
-        "code": 301,
-        "ms": 956,
+        "code": 206,
+        "ms": 127,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -1272,7 +1273,7 @@
       "desc": "稳定维护的 TVBox 配置",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 5,
         "clean": 4,
         "stable": 5
       },
@@ -1281,16 +1282,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 1240,
+        "ms": 159,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1304,7 +1305,7 @@
       "desc": "多仓配置，源更换较勤",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
@@ -1312,17 +1313,17 @@
       "firstSeen": "2026-10-25",
       "mirrors": [],
       "check": {
-        "code": 301,
-        "ms": 913,
+        "code": 206,
+        "ms": 2397,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.8,
+      "lastOk": "2026-12-03",
+      "rating": 3.5,
       "reach": "cn"
     },
     {
@@ -1336,7 +1337,7 @@
       "desc": "MoonTV 增强版影视聚合播放器，可自建",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -1345,16 +1346,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 2038,
+        "ms": 521,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -1368,7 +1369,7 @@
       "desc": "跨平台桌面视频资源播放器",
       "scores": {
         "rich": 5,
-        "fast": 1,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -1377,16 +1378,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 9082,
+        "ms": 457,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -1401,7 +1402,7 @@
       "desc": "高性能网盘资源搜索 API 服务，可自架",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -1410,16 +1411,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 2089,
+        "ms": 112,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 5,
       "reach": "cn"
     },
     {
@@ -1442,15 +1443,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 427,
+        "ms": 486,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -1474,15 +1475,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 492,
+        "ms": 495,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -1500,7 +1501,7 @@
       "desc": "起点/番茄付费书基本都有，更新快，实测可搜到《大梦主》全本目录",
       "scores": {
         "rich": 5,
-        "fast": 1,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1509,16 +1510,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 5333,
+        "ms": 1105,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.8,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn",
       "search": "https://www.81zw.cc/search.php?q={q}"
     },
@@ -1544,15 +1545,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 214,
+        "ms": 258,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn",
       "search": "https://www.biquge520.net/search.php?q={q}"
@@ -1570,7 +1571,7 @@
       "desc": "主打完本小说，起点完结书收录全，适合一口气追完",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -1579,16 +1580,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1816,
+        "ms": 266,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.5,
+      "lastOk": "2026-12-03",
+      "rating": 5,
       "reach": "cn",
       "search": "https://quanben.io/index.php?c=book&a=search&keywords={q}"
     },
@@ -1614,13 +1615,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 647,
+        "ms": 249,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-21",
@@ -1642,7 +1643,7 @@
       "desc": "笔趣阁主站之一，作为 81zw 的备用源，两者互为容灾",
       "scores": {
         "rich": 4,
-        "fast": 4,
+        "fast": 5,
         "clean": 4,
         "stable": 5
       },
@@ -1651,16 +1652,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 700,
+        "ms": 135,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn",
       "search": "https://www.biquge5.com/search.php?q={q}"
     },
@@ -1676,7 +1677,7 @@
       "desc": "笔趣阁系备用站，书库与 biquge520 高度重合",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 5,
         "clean": 4,
         "stable": 5
       },
@@ -1685,16 +1686,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 927,
+        "ms": 272,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn",
       "search": "https://www.bqgxs.com/search.php?q={q}"
     },
@@ -1720,15 +1721,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 45,
+        "ms": 72,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1754,12 +1755,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 3452,
+        "ms": 5967,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-15",
@@ -1780,7 +1781,7 @@
       "desc": "TXT 全本下载，按书名/作者检索，资源量在下载站里排前列",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
@@ -1789,16 +1790,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 3152,
+        "ms": 660,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 3.8,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1814,7 +1815,7 @@
       "desc": "十几年的老站，完本资源稳定，界面极简无广告",
       "scores": {
         "rich": 4,
-        "fast": 2,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -1823,16 +1824,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 3795,
+        "ms": 495,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1848,7 +1849,7 @@
       "desc": "日系轻小说与翻译作品社区，中文轻小说资源最全",
       "scores": {
         "rich": 5,
-        "fast": 5,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -1857,16 +1858,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 328,
+        "ms": 726,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.8,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1891,15 +1892,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 444,
+        "ms": 867,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.724Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://fanqienovel.com/search/{q}"
@@ -1917,7 +1918,7 @@
       "desc": "全场免费的正版站，主打完本精品，适合通勤刷",
       "scores": {
         "rich": 5,
-        "fast": 2,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1926,16 +1927,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 4054,
+        "ms": 961,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.725Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1951,7 +1952,7 @@
       "desc": "免费原创文学站，签约作者多，女频与都市向突出",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 2,
         "clean": 4,
         "stable": 5
       },
@@ -1960,16 +1961,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1183,
+        "ms": 2178,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.725Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 3.8,
       "reach": "cn"
     },
     {
@@ -1985,7 +1986,7 @@
       "desc": "二次元同人与轻小说主场，大量免费连载，社区氛围浓",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 2,
         "clean": 4,
         "stable": 5
       },
@@ -1994,16 +1995,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1465,
+        "ms": 2163,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.725Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4,
       "reach": "cn"
     },
     {
@@ -2028,15 +2029,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 836,
+        "ms": 775,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.725Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -2062,15 +2063,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1022,
+        "ms": 1080,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.730Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://weread.qq.com/web/search/books?keyword={q}"
@@ -2097,15 +2098,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 611,
+        "ms": 881,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://book.qq.com/so/{q}"
@@ -2123,7 +2124,7 @@
       "desc": "网文源头，付费章节最全；免费频道可白嫖部分老书",
       "scores": {
         "rich": 5,
-        "fast": 5,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -2132,16 +2133,16 @@
       "mirrors": [],
       "check": {
         "code": 202,
-        "ms": 228,
+        "ms": 525,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.8,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn",
       "search": "https://www.qidian.com/so/{q}.html"
     },
@@ -2158,7 +2159,7 @@
       "desc": "查评分和书评再决定追不追，避免踩雷烂尾书",
       "scores": {
         "rich": 4,
-        "fast": 2,
+        "fast": 3,
         "clean": 5,
         "stable": 5
       },
@@ -2167,16 +2168,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 2791,
+        "ms": 1795,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn",
       "search": "https://search.douban.com/book/subject_search?search_text={q}"
     },
@@ -2193,7 +2194,7 @@
       "desc": "女频原创大本营，免费章节多，耽美/言情向首选",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -2202,16 +2203,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 1489,
+        "ms": 428,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.3,
+      "lastOk": "2026-12-03",
+      "rating": 4.5,
       "reach": "cn",
       "search": "https://www.jjwxc.net/search.php?kw={q}"
     },
@@ -2237,15 +2238,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 699,
+        "ms": 669,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -2271,15 +2272,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 480,
+        "ms": 895,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -2305,15 +2306,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 433,
+        "ms": 699,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -2339,15 +2340,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 145,
+        "ms": 189,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -2364,7 +2365,7 @@
       "desc": "老牌书源仓库，稳定性好，适合作为 XIU2 的补充源",
       "scores": {
         "rich": 4,
-        "fast": 5,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -2373,16 +2374,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 364,
+        "ms": 428,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4.5,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -2398,7 +2399,7 @@
       "desc": "书源在线索引站，一键导入阅读 App，无需手动复制链接",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -2407,16 +2408,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1077,
+        "ms": 827,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-02",
-      "rating": 4,
+      "lastOk": "2026-12-03",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -2429,24 +2430,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 2,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.3,
+      "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 3259,
+        "ms": 517,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2459,24 +2460,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 2,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.3,
+      "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 3534,
+        "ms": 592,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2496,17 +2497,17 @@
       "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 3241,
+        "ms": 2604,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2519,24 +2520,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 1,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1043,
+        "ms": 5109,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2549,24 +2550,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1228,
+        "ms": 821,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2586,17 +2587,17 @@
       "rating": 4,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 388,
+        "ms": 308,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2616,17 +2617,17 @@
       "rating": 3.5,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1154,
+        "ms": 1701,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2639,24 +2640,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 5,
+        "fast": 3,
         "clean": 3,
         "stable": 5
       },
-      "rating": 4,
+      "rating": 3.5,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 364,
+        "ms": 915,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2676,17 +2677,17 @@
       "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 2283,
+        "ms": 3307,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2699,24 +2700,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 4,
+        "fast": 3,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.8,
+      "rating": 3.5,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 865,
+        "ms": 1371,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.094Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2736,17 +2737,17 @@
       "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 2979,
+        "ms": 2119,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2766,17 +2767,17 @@
       "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 2840,
+        "ms": 2421,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2789,24 +2790,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 2,
+        "fast": 1,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.3,
+      "rating": 3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 3013,
+        "ms": 7749,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2826,17 +2827,17 @@
       "rating": 3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 8138,
+        "ms": 6881,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2849,24 +2850,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 4,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.8,
+      "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 519,
+        "ms": 2779,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2879,24 +2880,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 1,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1765,
+        "ms": 7161,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     },
     {
@@ -2916,17 +2917,17 @@
       "rating": 3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-02",
+      "lastOk": "2026-12-03",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 5800,
+        "ms": 5251,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-02T01:01:18.095Z"
+        "at": "2026-12-03T01:00:47.731Z"
       }
     }
   ]
