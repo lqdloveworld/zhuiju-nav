@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T01:00:57.184Z",
+  "updatedAt": "2026-12-14T01:00:43.053Z",
   "categories": [
     {
       "id": "online",
@@ -70,7 +70,7 @@
       "desc": "热门在线影视，速度快/纯净",
       "scores": {
         "rich": 5,
-        "fast": 3,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -79,16 +79,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1861,
+        "ms": 540,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.175Z"
+        "at": "2026-12-14T01:00:43.043Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.5,
+      "lastOk": "2026-12-14",
+      "rating": 4.8,
       "reach": "cn"
     },
     {
@@ -111,15 +111,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 125,
+        "ms": 217,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -143,15 +143,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 184,
+        "ms": 247,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -176,13 +176,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 595,
+        "ms": 642,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "lastOk": "2026-12-06",
@@ -211,12 +211,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 568,
+        "ms": 625,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "lastOk": "2026-10-25",
       "rating": 4,
@@ -245,12 +245,12 @@
       "mirrors": [],
       "check": {
         "code": 523,
-        "ms": 7249,
+        "ms": 1483,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "rating": 3.8,
@@ -278,15 +278,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 129,
+        "ms": 227,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -301,7 +301,7 @@
       "desc": "综合影视资源多，无广告",
       "scores": {
         "rich": 4,
-        "fast": 5,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -310,16 +310,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 372,
+        "ms": 801,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.5,
+      "lastOk": "2026-12-14",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -345,12 +345,12 @@
       ],
       "check": {
         "code": 403,
-        "ms": 922,
+        "ms": 695,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "lastOk": "2026-10-25",
       "rating": 3.3,
@@ -378,13 +378,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 10171,
+        "ms": 10084,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-13",
@@ -413,15 +413,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 129,
+        "ms": 295,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "vpn"
     },
@@ -437,7 +437,7 @@
       "desc": "国内海外影视剧资源",
       "scores": {
         "rich": 4,
-        "fast": 4,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -446,16 +446,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 645,
+        "ms": 1005,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.3,
+      "lastOk": "2026-12-14",
+      "rating": 4,
       "reach": "vpn"
     },
     {
@@ -479,12 +479,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 448,
+        "ms": 438,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "lastOk": "2026-11-18",
       "rating": 2.5,
@@ -515,15 +515,15 @@
       ],
       "check": {
         "code": 206,
-        "ms": 431,
+        "ms": 528,
         "ok": true,
         "limited": false,
         "mirror": "https://github.com/fish2018/pansou",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -548,12 +548,12 @@
       "mirrors": [],
       "check": {
         "code": 502,
-        "ms": 302,
+        "ms": 273,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "rating": 3.5,
@@ -583,12 +583,12 @@
       "mirrors": [],
       "check": {
         "code": 502,
-        "ms": 214,
+        "ms": 276,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.176Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "rating": 3.5,
@@ -617,12 +617,12 @@
       "mirrors": [],
       "check": {
         "code": 502,
-        "ms": 451,
+        "ms": 450,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "rating": 3,
@@ -651,15 +651,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 817,
+        "ms": 707,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -684,15 +684,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1426,
+        "ms": 1368,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4,
       "reach": "cn"
     },
@@ -716,13 +716,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 714,
+        "ms": 671,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
       "rating": 3.3,
@@ -750,15 +750,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 668,
+        "ms": 682,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4,
       "reach": "cn"
     },
@@ -782,15 +782,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 810,
+        "ms": 840,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -814,15 +814,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 187,
+        "ms": 208,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -847,15 +847,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1421,
+        "ms": 1903,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 3.8,
       "reach": "cn"
     },
@@ -879,12 +879,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 732,
+        "ms": 808,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.044Z"
       },
       "lastOk": "2026-10-25",
       "rating": 2.5,
@@ -915,15 +915,15 @@
       ],
       "check": {
         "code": 206,
-        "ms": 460,
+        "ms": 437,
         "ok": true,
         "limited": false,
         "mirror": "https://github.com/howie6879/owllook",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -939,7 +939,7 @@
       "desc": "聚合网盘电子书资源的搜索入口",
       "scores": {
         "rich": 5,
-        "fast": 4,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -948,16 +948,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 442,
+        "ms": 377,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 5,
       "reach": "cn"
     },
     {
@@ -981,17 +981,17 @@
       "mirrors": [],
       "check": {
         "code": 307,
-        "ms": 233,
+        "ms": 179,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
       "rating": 4.5,
       "reach": "vpn",
-      "lastOk": "2026-12-13"
+      "lastOk": "2026-12-14"
     },
     {
       "id": "annas",
@@ -1014,13 +1014,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 7,
+        "ms": 31,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
       "rating": 3.3,
@@ -1051,15 +1051,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 348,
+        "ms": 324,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 5,
       "reach": "cn"
     },
@@ -1075,7 +1075,7 @@
       "desc": "免费无广告的番剧采集与在线观看",
       "scores": {
         "rich": 4,
-        "fast": 5,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -1086,16 +1086,16 @@
       ],
       "check": {
         "code": 206,
-        "ms": 296,
+        "ms": 497,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1121,15 +1121,15 @@
       ],
       "check": {
         "code": 200,
-        "ms": 85,
+        "ms": 121,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1153,12 +1153,12 @@
       "mirrors": [],
       "check": {
         "code": 444,
-        "ms": 169,
+        "ms": 161,
         "ok": false,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
       "rating": 3,
@@ -1188,15 +1188,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 162,
+        "ms": 132,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1225,10 +1225,10 @@
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1252,15 +1252,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 79,
+        "ms": 80,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1284,15 +1284,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 131,
+        "ms": 157,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -1307,7 +1307,7 @@
       "desc": "多仓配置，源更换较勤",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
@@ -1316,16 +1316,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 1615,
+        "ms": 2351,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 3.8,
+      "lastOk": "2026-12-14",
+      "rating": 3.5,
       "reach": "cn"
     },
     {
@@ -1339,7 +1339,7 @@
       "desc": "MoonTV 增强版影视聚合播放器，可自建",
       "scores": {
         "rich": 5,
-        "fast": 4,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -1348,16 +1348,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 422,
+        "ms": 347,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 5,
       "reach": "cn"
     },
     {
@@ -1380,15 +1380,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 417,
+        "ms": 432,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1413,15 +1413,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 22,
+        "ms": 28,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 5,
       "reach": "cn"
     },
@@ -1436,7 +1436,7 @@
       "desc": "夸克网盘自动签到、转存、整理",
       "scores": {
         "rich": 4,
-        "fast": 5,
+        "fast": 4,
         "clean": 5,
         "stable": 5
       },
@@ -1445,16 +1445,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 322,
+        "ms": 465,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1477,15 +1477,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 375,
+        "ms": 392,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1503,7 +1503,7 @@
       "desc": "起点/番茄付费书基本都有，更新快，实测可搜到《大梦主》全本目录",
       "scores": {
         "rich": 5,
-        "fast": 5,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1512,16 +1512,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 273,
+        "ms": 1573,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 4.3,
       "reach": "cn",
       "search": "https://www.81zw.cc/search.php?q={q}"
     },
@@ -1538,7 +1538,7 @@
       "desc": "笔趣阁镜像站，起点独家书收录完整，章节与正版同步更新",
       "scores": {
         "rich": 5,
-        "fast": 5,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -1547,16 +1547,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 200,
+        "ms": 576,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 4.5,
       "reach": "cn",
       "search": "https://www.biquge520.net/search.php?q={q}"
     },
@@ -1582,15 +1582,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 227,
+        "ms": 232,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 5,
       "reach": "cn",
       "search": "https://quanben.io/index.php?c=book&a=search&keywords={q}"
@@ -1617,13 +1617,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 624,
+        "ms": 631,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-21",
@@ -1654,15 +1654,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 236,
+        "ms": 213,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://www.biquge5.com/search.php?q={q}"
@@ -1688,15 +1688,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 210,
+        "ms": 233,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://www.bqgxs.com/search.php?q={q}"
@@ -1723,15 +1723,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 58,
+        "ms": 34,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1757,12 +1757,12 @@
       "mirrors": [],
       "check": {
         "code": 403,
-        "ms": 433,
+        "ms": 436,
         "ok": false,
         "limited": true,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
       "lastOk": "2026-11-15",
@@ -1792,15 +1792,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 166,
+        "ms": 158,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.045Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -1826,15 +1826,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 170,
+        "ms": 180,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.177Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -1851,7 +1851,7 @@
       "desc": "日系轻小说与翻译作品社区，中文轻小说资源最全",
       "scores": {
         "rich": 5,
-        "fast": 1,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -1860,16 +1860,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 10249,
+        "ms": 581,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 3.8,
+      "lastOk": "2026-12-14",
+      "rating": 4.5,
       "reach": "cn"
     },
     {
@@ -1894,15 +1894,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1111,
+        "ms": 901,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.3,
       "reach": "cn",
       "search": "https://fanqienovel.com/search/{q}"
@@ -1920,7 +1920,7 @@
       "desc": "全场免费的正版站，主打完本精品，适合通勤刷",
       "scores": {
         "rich": 5,
-        "fast": 4,
+        "fast": 3,
         "clean": 4,
         "stable": 5
       },
@@ -1929,16 +1929,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 727,
+        "ms": 1015,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.5,
+      "lastOk": "2026-12-14",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1954,7 +1954,7 @@
       "desc": "免费原创文学站，签约作者多，女频与都市向突出",
       "scores": {
         "rich": 4,
-        "fast": 3,
+        "fast": 4,
         "clean": 4,
         "stable": 5
       },
@@ -1963,16 +1963,16 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1140,
+        "ms": 817,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4,
+      "lastOk": "2026-12-14",
+      "rating": 4.3,
       "reach": "cn"
     },
     {
@@ -1992,22 +1992,24 @@
         "clean": 4,
         "stable": 5
       },
-      "status": "live",
+      "status": "unreachable",
       "firstSeen": "2026-10-28",
       "mirrors": [],
       "check": {
-        "code": 200,
-        "ms": 595,
-        "ok": true,
+        "code": 0,
+        "ms": 312,
+        "ok": false,
         "limited": false,
         "mirror": null,
+        "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
       "lastOk": "2026-12-13",
       "rating": 4.5,
-      "reach": "cn"
+      "reach": "cn",
+      "unreachableSince": "2026-12-14"
     },
     {
       "id": "sfacg",
@@ -2031,15 +2033,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 750,
+        "ms": 747,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -2065,15 +2067,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1000,
+        "ms": 1073,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://weread.qq.com/web/search/books?keyword={q}"
@@ -2100,15 +2102,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 614,
+        "ms": 712,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://book.qq.com/so/{q}"
@@ -2135,15 +2137,15 @@
       "mirrors": [],
       "check": {
         "code": 202,
-        "ms": 570,
+        "ms": 434,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn",
       "search": "https://www.qidian.com/so/{q}.html"
@@ -2170,15 +2172,15 @@
       "mirrors": [],
       "check": {
         "code": 200,
-        "ms": 1030,
+        "ms": 1050,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.3,
       "reach": "cn",
       "search": "https://search.douban.com/book/subject_search?search_text={q}"
@@ -2205,15 +2207,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 24,
+        "ms": 20,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn",
       "search": "https://www.jjwxc.net/search.php?kw={q}"
@@ -2231,7 +2233,7 @@
       "desc": "命令行批量下载小说，内置多书源，一条命令把整本存成 TXT/EPUB",
       "scores": {
         "rich": 5,
-        "fast": 4,
+        "fast": 5,
         "clean": 5,
         "stable": 5
       },
@@ -2240,16 +2242,16 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 465,
+        "ms": 393,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
-      "rating": 4.8,
+      "lastOk": "2026-12-14",
+      "rating": 5,
       "reach": "cn"
     },
     {
@@ -2274,15 +2276,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 416,
+        "ms": 467,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.5,
       "reach": "cn"
     },
@@ -2308,15 +2310,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 425,
+        "ms": 424,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -2342,15 +2344,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 130,
+        "ms": 132,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.8,
       "reach": "cn"
     },
@@ -2376,15 +2378,15 @@
       "mirrors": [],
       "check": {
         "code": 206,
-        "ms": 415,
+        "ms": 422,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "rating": 4.3,
       "reach": "cn"
     },
@@ -2410,13 +2412,13 @@
       "mirrors": [],
       "check": {
         "code": 0,
-        "ms": 317,
+        "ms": 1194,
         "ok": false,
         "limited": false,
         "mirror": null,
         "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       },
       "failStreak": 0,
       "lastOk": "2026-12-11",
@@ -2434,24 +2436,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 5,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 4,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1814,
+        "ms": 355,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2471,17 +2473,17 @@
       "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 582,
+        "ms": 560,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2501,17 +2503,17 @@
       "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 2110,
+        "ms": 2756,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2531,17 +2533,17 @@
       "rating": 4,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 80,
+        "ms": 163,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2559,22 +2561,20 @@
         "stable": 5
       },
       "rating": 3.8,
-      "status": "unreachable",
+      "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-12",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
-        "code": 0,
-        "ms": 10496,
-        "ok": false,
+        "code": 200,
+        "ms": 411,
+        "ok": true,
         "limited": false,
         "mirror": null,
-        "error": "fetch failed",
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
-      },
-      "unreachableSince": "2026-12-13"
+        "at": "2026-12-14T01:00:43.046Z"
+      }
     },
     {
       "id": "ymck-pro",
@@ -2586,24 +2586,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 5,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
-      "rating": 4,
+      "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 66,
+        "ms": 755,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2623,17 +2623,17 @@
       "rating": 3.5,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1599,
+        "ms": 907,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2646,24 +2646,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 4,
+        "fast": 5,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.8,
+      "rating": 4,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 819,
+        "ms": 303,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2676,24 +2676,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 4,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 1087,
+        "ms": 644,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2713,17 +2713,17 @@
       "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 697,
+        "ms": 788,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2736,24 +2736,24 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 3,
+        "fast": 2,
         "clean": 3,
         "stable": 5
       },
-      "rating": 3.5,
+      "rating": 3.3,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 1633,
+        "ms": 2970,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2773,17 +2773,17 @@
       "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 718,
+        "ms": 558,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2803,17 +2803,17 @@
       "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 585,
+        "ms": 555,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2833,17 +2833,17 @@
       "rating": 3.5,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 206,
-        "ms": 1406,
+        "ms": 1636,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2856,26 +2856,25 @@
       "mirrors": [],
       "scores": {
         "rich": 3,
-        "fast": 4,
+        "fast": 5,
         "clean": 3,
         "stable": 4
       },
-      "rating": 3.5,
-      "status": "limited",
+      "rating": 3.8,
+      "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-09",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
-        "code": 401,
-        "ms": 364,
-        "ok": false,
-        "limited": true,
+        "code": 206,
+        "ms": 392,
+        "ok": true,
+        "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
-      },
-      "unreachableSince": "2026-12-10"
+        "at": "2026-12-14T01:00:43.046Z"
+      }
     },
     {
       "id": "xmbjm-fh4u-org",
@@ -2894,17 +2893,17 @@
       "rating": 3.8,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 584,
+        "ms": 437,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     },
     {
@@ -2924,17 +2923,17 @@
       "rating": 4,
       "status": "live",
       "firstSeen": "2026-10-25",
-      "lastOk": "2026-12-13",
+      "lastOk": "2026-12-14",
       "failStreak": 0,
       "source": "zhuiju",
       "check": {
         "code": 200,
-        "ms": 244,
+        "ms": 221,
         "ok": true,
         "limited": false,
         "mirror": null,
         "vantage": "local",
-        "at": "2026-12-13T01:00:57.178Z"
+        "at": "2026-12-14T01:00:43.046Z"
       }
     }
   ]
